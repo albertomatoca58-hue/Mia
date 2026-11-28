@@ -1,0 +1,6 @@
+{
+  "name": "Mia Inglês",
+  "description": "Professora de Inglês carinhosa para iniciantes em Angola, com aulas básicas e chat interativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

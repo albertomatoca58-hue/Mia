@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Mia Inglês</string>
+    <string name="nav_lessons">Aulas</string>
+    <string name="nav_chat">Chat com Mia</string>
+    <string name="cd_mia_avatar">Retrato ilustrado da professora Mia sorrindo</string>
+    <string name="cd_welcome_banner">Ilustração de boas-vindas para aprender inglês com a Mia em Angola</string>
+    <string name="cd_back">Voltar</string>
+    <string name="cd_speak_normal">Ouvir pronúncia em inglês</string>
+    <string name="cd_speak_slow">Ouvir pronúncia devagar</string>
+    <string name="cd_send_message">Enviar mensagem para a Mia</string>
+    <string name="cd_reset_chat">Começar nova conversa com a Mia</string>
+    <string name="cd_lesson_completed">Aula concluída</string>
+    <string name="home_greeting_title">Olá! Eu sou a Mia</string>
+    <string name="home_greeting_subtitle">A tua professora de inglês em Angola. Vamos aprender passo a passo, com calma e alegria!</string>
+    <string name="home_lessons_section_title">As tuas primeiras aulas</string>
+    <string name="home_chat_cta_title">Queres praticar agora?</string>
+    <string name="home_chat_cta_subtitle">Conversa comigo em inglês ou português. Eu corrijo-te com muita calma!</string>
+    <string name="home_chat_cta_button">Falar com a Mia</string>
+    <string name="chat_title">Professora Mia</string>
+    <string name="chat_subtitle">Online • Explica em português, pratica em inglês</string>
+    <string name="chat_input_placeholder">Escreve aqui em português ou inglês…</string>
+    <string name="chat_thinking">A Mia está a escrever com carinho…</string>
+    <string name="lesson_listen">Ouvir</string>
+    <string name="lesson_listen_slow">Devagar</string>
+    <string name="lesson_pronunciation_prefix">Como se lê:</string>
+    <string name="lesson_example_title">Exemplo no dia a dia</string>
+    <string name="lesson_quiz_title">Vamos testar o que aprendeste?</string>
+    <string name="lesson_mark_done">Concluir esta aula</string>
+    <string name="lesson_marked_done">Aula concluída!</string>
+    <string name="lesson_practice_with_mia">Praticar esta aula com a Mia</string>
+    <string name="error_retry">Tentar novamente</string>
+</resources>
